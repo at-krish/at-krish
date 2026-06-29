@@ -21,6 +21,4 @@ Full Stack Developer from India 🇮🇳
 
 ## 📫 Connect with me
 
-LinkedIn:
-GitHub:
-Portfolio:
+LinkedIn:https://www.linkedin.com/in/krish-kakadiya-b204b8229/?isSelfProfile=false
